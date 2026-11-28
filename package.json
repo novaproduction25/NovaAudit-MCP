@@ -1,0 +1,27 @@
+{
+  "name": "novaaudit-mcp",
+  "version": "1.0.1",
+  "description": "MCP server for Playwright-based Core Web Vitals and technical SEO audits.",
+  "type": "module",
+  "engines": {
+    "node": ">=20.11.0"
+  },
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/index.js",
+    "typecheck": "tsc --noEmit -p tsconfig.test.json",
+    "test": "tsx --test test/*.test.ts"
+  },
+  "dependencies": {
+    "ipaddr.js": "2.5.0",
+    "playwright": "1.65.1",
+    "zod": "4.6.7",
+    "@modelcontextprotocol/server": "2.4.0"
+  },
+  "devDependencies": {
+    "@types/node": "22.20.7",
+    "tsx": "4.23.15",
+    "typescript": "5.9.3"
+  }
+}
